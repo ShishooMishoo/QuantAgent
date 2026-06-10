@@ -241,6 +241,15 @@ The system supports the following configuration parameters:
 
 You can view the full list of configurations in `default_config.py`.
 
+## 🤖 Developing with Claude Code
+
+This repository ships a Claude Code kit — `CLAUDE.md`, architecture/pitfalls
+docs in `docs/`, and task-specific skills in `.claude/skills/` — that lets
+cost-efficient models (Claude Sonnet 4.6) work on this codebase at the level
+of larger models. It is picked up automatically when you run `claude` from the
+repo root. See [docs/CLAUDE_SETUP.md](docs/CLAUDE_SETUP.md) for the full
+description and installation options.
+
 ## 🤝 Contributing
 
 1. Fork the repository
